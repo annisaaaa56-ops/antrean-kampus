@@ -1,5 +1,5 @@
 # Layanan Antrean Kampus
-Status: profil anggota lengkap, diperbarui dessyadell043-del
+Status: profil anggota lengkap, diperbarui yudamin1
 
 Layanan Antrean Kampus adalah aplikasi web untuk mengelola antrean layanan kampus secara tertib dan transparan. Mahasiswa dapat mengambil nomor antrean secara online, melihat posisi antrean, dan mendapatkan perkiraan waktu tunggu tanpa harus mengantre secara fisik.
 
